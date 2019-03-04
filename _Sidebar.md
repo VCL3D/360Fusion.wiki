@@ -1,4 +1,4 @@
 ### **360Fusion Wiki**
 * [Home](https://github.com/VCL3D/360Fusion/wiki)
-* [Installation]()
+* [Installation](https://github.com/VCL3D/360Fusion/wiki/Installation)
 * [Usage]()
